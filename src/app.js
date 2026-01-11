@@ -1,11 +1,25 @@
-import "bootstrap";
-import "./style.css";
+let pronoun = ['the', 'our'];
+let adj = ['great', 'big'];
+let noun = ['jogger', 'racoon'];
 
 
-import "./assets/img/rigo-baby.jpg";
-import "./assets/img/4geeks.ico";
+function generator() {
 
-window.onload = function() {
-  //write your code here
-  console.log("Hello Rigo from the console!");
-};
+    for (let pronoun1 of pronoun) {
+        for (let adj1 of adj) {
+            for (let noun1 of noun) {
+                console.log(pronoun1 + adj1 + noun1 + ".com")
+            }
+        }
+    }
+
+
+}
+
+generator();
+
+
+
+
+
+
